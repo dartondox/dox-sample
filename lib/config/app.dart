@@ -83,6 +83,12 @@ AppConfig appConfig = AppConfig(
   /// Cache stores (config/cache.dart)
   cache: cache,
 
+  /// Opt-in framework behaviors
+  /// -------------------------------
+  /// `cacheCopies`: `Cache().store()`, `.tag()` and `.tags()` give a new
+  /// `Cache`, so a `Cache` kept in a variable does not change.
+  flags: const CoreFlags(cacheCopies: true),
+
   /// Cors configuration
   cors: cors,
 

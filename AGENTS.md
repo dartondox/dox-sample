@@ -62,7 +62,7 @@ If your tool has no skill support, open `<folder>/<skill>/SKILL.md` as a normal 
 | `lib/app/jobs/` | Queue jobs. File: `<name>.job.dart`. |
 | `lib/config/` | App config. `env.dart` is the typed env. `app.dart` is the main `AppConfig`. |
 | `lib/routes/` | Routers. `api.dart` (prefix `api`) and `web.dart` (no prefix). |
-| `lib/providers/` | Providers that start services (ORM, queue, storage, scheduler). |
+| `lib/providers/` | Providers that start services (ORM, queue, storage, scheduler, validation). |
 | `lib/generated/` | Made by build_runner. Never edit. |
 | `db/migration/` | Migrations. `migrations.dart` is the list. The CLI writes it. |
 | `db/seeders/` | Seeders. `seeders.dart` is the list. The CLI writes it. |
