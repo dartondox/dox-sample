@@ -1,6 +1,0 @@
-# DTOs of the tests (test/support/) get their generated file too.
-targets:
-  $default:
-    builders:
-      dox_builder:
-        generate_for: ["lib/**", "test/**"]
