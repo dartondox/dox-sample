@@ -1,5 +1,6 @@
 import 'package:dox_core/dox_core.dart';
 import 'package:dox_migration/dox_migration.dart';
+import 'package:dox_orm/dox_orm.dart';
 import 'package:dox_sample/app/models/user/user.model.dart';
 import 'package:dox_sample/config/app.dart';
 import 'package:dox_sample/config/database.dart';
@@ -43,6 +44,10 @@ void main() {
     User? trashed = await User().withTrash().where('email', email).getFirst();
     await trashed?.forceDelete();
     expect(await User().withTrash().where('email', email).getFirst(), isNull);
+  });
+
+  test('the queue migration makes the job_batches table', () async {
+    expect(await QueryBuilder.table('job_batches').count(), isNonNegative);
   });
 
   test('user model: create from a map (fillable)', () async {
