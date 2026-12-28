@@ -164,7 +164,7 @@ Never edit generated files by hand:
 
 The app uses SQLite by default. To use Postgres or MySQL:
 
-1. Set `DB_CONNECTION=postgres` (or `mysql`) and the other `DB_*` keys in `.env`.
+1. Set `DB_CONNECTION=postgres` (or `mysql`) and the other `DB_*` keys in `.env`. `DB_NAME` is the name of the database, not a file path. For MySQL, set `DB_PORT=3306`.
 2. Start the app again.
 
 ## Check your work
