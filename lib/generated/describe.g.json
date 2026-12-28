@@ -1,0 +1,58 @@
+{
+  "describe": 1,
+  "models": [
+    {
+      "name": "User",
+      "table": "users",
+      "primary_key": "id",
+      "timestamps": true,
+      "soft_deletes": true,
+      "file": "lib/app/models/user/user.model.dart",
+      "fields": [
+        {
+          "name": "id",
+          "column": "id",
+          "type": "int",
+          "nullable": false
+        },
+        {
+          "name": "name",
+          "column": "name",
+          "type": "String",
+          "nullable": true
+        },
+        {
+          "name": "email",
+          "column": "email",
+          "type": "String",
+          "nullable": true
+        },
+        {
+          "name": "password",
+          "column": "password",
+          "type": "String",
+          "nullable": true
+        },
+        {
+          "name": "createdAt",
+          "column": "created_at",
+          "type": "DateTime",
+          "nullable": true
+        },
+        {
+          "name": "updatedAt",
+          "column": "updated_at",
+          "type": "DateTime",
+          "nullable": true
+        }
+      ],
+      "relations": [],
+      "computed": [],
+      "scopes": [],
+      "hidden": [
+        "password"
+      ],
+      "visible": []
+    }
+  ]
+}
